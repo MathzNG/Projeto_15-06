@@ -1,0 +1,33 @@
+body {
+    background-color: rgb(0, 107, 107);
+    margin: 0;
+    padding: 40px;
+    font-family: Arial, sans-serif;
+}
+
+.cartao{
+    background-color: antiquewhite;
+    max-width: 360px;
+    margin: 0 auto;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(137, 255, 255);
+    text-align: center;
+}
+
+.cartao2{
+    background-color: antiquewhite;
+    max-width: 360px;
+    margin: 20px auto;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(137, 255, 255);
+    text-align: center;
+}
+
+button{
+    background-color: aquamarine;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 12px;
+}
